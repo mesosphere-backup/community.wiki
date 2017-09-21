@@ -1,1 +1,1 @@
-### Welcome to the DC/OS community team documentation site !
+### Welcome to the DC/OS Community Team documentation site !
