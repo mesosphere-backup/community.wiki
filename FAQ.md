@@ -1,4 +1,4 @@
-This is a collection of Frequently Asked Questions from our Slack channels
+This is a collection of Frequently Asked Questions from our Slack channels. We've just started building up this content, and will be adding to it on a regular basis. If you have anything which you think would be useful to our community, please add it here. 
 
 # Networking
 
