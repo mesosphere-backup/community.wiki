@@ -17,8 +17,8 @@ _A reasonable list seems to be :_
 
 **How do I authenticate automated processes to run commands against the DCOS API ?**
 
-Auth tokens provide a mechanism for authenticating automatically, although they have an expiry period and may need to be renewed. 
+[Authentication tokens](https://dcos.io/docs/1.10/security/iam-api/) provide a mechanism for authenticating automatically, although they have an expiry period and may need to be renewed. 
 
-Useful thread on automating token renewal
+There is a useful [thread[(https://groups.google.com/a/dcos.io/forum/?utm_medium=email&utm_source=footer#!msg/users/zj-R3_uDIlQ/-NOJwguLBwAJ) on the mailing list discussing possible solutions to automating token renewal
 
 https://groups.google.com/a/dcos.io/forum/?utm_medium=email&utm_source=footer#!msg/users/zj-R3_uDIlQ/-NOJwguLBwAJ
