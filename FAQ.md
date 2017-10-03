@@ -28,3 +28,9 @@ _A reasonable list seems to be :_
 
 There is a useful [thread](https://groups.google.com/a/dcos.io/forum/?utm_medium=email&utm_source=footer#!msg/users/zj-R3_uDIlQ/-NOJwguLBwAJ) on the mailing list discussing possible solutions to automating token renewal
 
+
+# Scheduling
+
+**How can I run a process on every agent node ?**
+
+Set the instance count for the task higher than number of cluster nodes, and specifying [unique](https://mesosphere.github.io/marathon/docs/constraints.html#unique-operator) hostname constraint. This method doesn't allow you to run the task on master nodes, only agents.
