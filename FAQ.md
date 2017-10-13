@@ -27,12 +27,12 @@ This may happen if you set a number of upstream resolvers before your local reso
 eg.
  - 8.8.8.8
  - 8.8.4.4
- - <some private local DNS>
+ - private local DNS
 
 The solution to this is to only set your local DNS in config.yml and handle forwarding in your local DNS server.
 
 eg.
- - <some private local DNS>
+ - private local DNS
 
 # Authentication
 
