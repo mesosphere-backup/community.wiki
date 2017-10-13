@@ -20,6 +20,20 @@ _A reasonable list seems to be :_
     127.0.0.1
     localhost
 
+**DNS resolution from inside my cluster to external hosts is intermittent
+
+This may happen if you set a number of upstream resolvers before your local resolver in config.yml, due to the way DNS resolution will round robin to attempt to resolve an entry. 
+
+eg.
+ - 8.8.8.8
+ - 8.8.4.4
+ - <some private local DNS>
+
+The solution to this is to only set your local DNS in config.yml and handle forwarding in your local DNS server.
+
+eg.
+ - <some private local DNS>
+
 # Authentication
 
 **How do I authenticate automated processes to run commands against the DCOS API ?**
