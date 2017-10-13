@@ -24,15 +24,19 @@ _A reasonable list seems to be :_
 
 This may happen if you set a number of upstream resolvers before your local resolver in config.yml, due to the way DNS resolution will round robin to attempt to resolve an entry. 
 
-eg.
+```
+resolvers:
  - 8.8.8.8
  - 8.8.4.4
  - private local DNS
+```
 
 The solution to this is to only set your local DNS in config.yml and handle forwarding in your local DNS server.
 
-eg.
+```
+resolvers:
  - private local DNS
+```
 
 # Authentication
 
