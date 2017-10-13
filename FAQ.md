@@ -20,7 +20,7 @@ _A reasonable list seems to be :_
     127.0.0.1
     localhost
 
-**DNS resolution from inside my cluster to external hosts is intermittent
+**DNS resolution from inside my cluster to external hosts is intermittent**
 
 This may happen if you set a number of upstream resolvers before your local resolver in config.yml, due to the way DNS resolution will round robin to attempt to resolve an entry. 
 
