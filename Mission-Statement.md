@@ -2,6 +2,6 @@ The Community Team’s mission is to support and grow communities in the DC/OS e
 
 We break this down into 3 key goals :
 
-Evangelize
-Content Creation
-Engagement
+* Evangelize
+* Content Creation
+* Engagement
