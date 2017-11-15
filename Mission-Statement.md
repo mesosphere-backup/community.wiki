@@ -6,7 +6,11 @@ The Community Team's mission is to support and grow communities in the DC/OS eco
 * Content Creation
 * Engagement
 
-## Methods
+## Why
+
+A strong community of informed, empowered users and contributors who can support each other is one of the most important assets an open source community can have. It provides sense of ownership of the project by others in the ecosystem and a healthy feedback loop for product improvements, which helps drive adoption.
+
+## How
  
 * Give presentations and workshops at events
 * Listen to and act upon feedback
