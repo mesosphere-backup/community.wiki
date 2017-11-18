@@ -1,5 +1,8 @@
 # DC/OS Community
-Welcome to the DC/OS community repo. Here you can learn more about the current activities of the community and browse the archives.
+
+Welcome to the DC/OS community Wiki. Browse these pages for answers to common DC/OS questions, and to find out about the community team's mission and work. 
+
+Below you will find a list of working group meetings (about DC/OS features) and other community meetings (about tooling around DC/OS). 
 
 ## Working Groups
 
@@ -17,12 +20,3 @@ Email [Joerg Schad](mailto:joerg@mesosphere.com) to propose a new working group.
 |-------|-------|---------------|--------------|----------|
 |Office Hour|[Judith Malnick](mailto:jmalnick@mesosphere.io)|#officehour|Most Thursdays, 10:00 am Pacific time <br> [Check for this week's meeting](https://www.meetup.com/DC-OS-Online-Meetup/) <br>[Join the Meeting](https://zoom.us/j/5214852707)| [Playlist](https://www.youtube.com/playlist?list=PLVWqoBEzghqdpHYXcOESRPLJseA6cRT_q)|
 |Configuration Management|[Miguel Bernadin](mailto:mbernadin@mesosphere.com)|#terraform <br> #install|Last Tuesday of the month, 9:00 am Pacific time <br> [Join the Meeting](https://zoom.us/j/350355755)| [Playlist](https://www.youtube.com/playlist?list=PLVWqoBEzghqfgZ8dMMCnDXaEn2HrYqu7q)|
-
-## The PMC
-The [Project Management Committee (PMC)](pmc) is charged with the management of the overall OSS project. Slides, notes, and a recording of each meeting of the PMC are made available in this repo.
-
-## Mission Statement
-Here's the mission statement for the Community Team at Mesosphere
-
-## FAQ
-A knowledgebase we're compiling based on questions asked on Slack and the mailing lists.
