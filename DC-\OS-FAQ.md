@@ -1,4 +1,4 @@
-This is a collection of Frequently Asked Questions from our Slack channels. We've just started building up this content, and will be adding to it on a regular basis. If you have anything which you think would be useful to our community, please add it here. 
+This is a collection of Frequently Asked Questions from our Slack channels. We've just started building up this content and will be adding to it on a regular basis. If you have anything which you think would be useful to our community, please add it here. You may also find your question answered in the official [Mesosphere Support Knowlege Base](https://support.mesosphere.com/hc/en-us).
 
 # Installation
 
@@ -6,6 +6,13 @@ This is a collection of Frequently Asked Questions from our Slack channels. We'v
 
 No, you can't scale master nodes in DC/OS or Mesos. You would need to create a new cluster with more masters. 
 
+**Can I shut down my cluster and restart it later?**
+
+No, a complete shutdown isn't supported. If you're interested in backing up and restoring your cluster, you can get some ideas from the unsupported method described in [this video](https://youtu.be/_ECSmHz5G2s)
+
+**Can I use resources more efficiently by putting my master node on the same host as an agent?**
+
+Nope, each DC/OS node needs its own machine (which can be physical or virtual)
 
 # Networking
 
@@ -42,13 +49,14 @@ resolvers:
 
 **How do I authenticate automated processes to run commands against the DCOS API ?**
 
-[Authentication tokens](https://dcos.io/docs/1.10/security/iam-api/) provide a mechanism for authenticating automatically, although they have an expiry period and may need to be renewed. 
+[Authentication tokens](https://dcos.io/docs/1.10/security/iam-api/) provide a mechanism for authenticating automatically, although they have an expiry period (default 5 days) and may need to be renewed. 
 
-There is a useful [thread](https://groups.google.com/a/dcos.io/forum/?utm_medium=email&utm_source=footer#!msg/users/zj-R3_uDIlQ/-NOJwguLBwAJ) on the mailing list discussing possible solutions to automating token renewal
+**How can I get my OAuth API token to last more than 5 days?**
 
+See this [blog post](https://medium.com/@richardgirges/authenticating-open-source-dc-os-with-third-party-services-125fa33a5add) and [thread](https://groups.google.com/a/dcos.io/forum/?utm_medium=email&utm_source=footer#!msg/users/zj-R3_uDIlQ/-NOJwguLBwAJ) on the mailing list for an unsupported fix. 
 
 # Scheduling
 
 **How can I run a process on every agent node ?**
 
-Set the instance count for the task higher than number of cluster nodes, and specifying [unique](https://mesosphere.github.io/marathon/docs/constraints.html#unique-operator) hostname constraint. This method doesn't allow you to run the task on master nodes, only agents.
+Set the instance count for the task higher than the number of cluster nodes, and specifying [unique](https://mesosphere.github.io/marathon/docs/constraints.html#unique-operator) hostname constraint. This method doesn't allow you to run the task on master nodes, only agents.
