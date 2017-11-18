@@ -1,4 +1,4 @@
-# DC/OS Community
+# DC/OS Community Wiki
 
 Welcome to the DC/OS community Wiki. Browse these pages for answers to common DC/OS questions, and to find out about the community team's mission and work. 
 
