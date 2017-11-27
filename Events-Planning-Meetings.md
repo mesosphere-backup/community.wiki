@@ -3,3 +3,23 @@
 * Upcoming CFP's within next 2 months
 * Upcoming events within next 2 months
 * New abstract ideas
+
+
+
+27 November 2017
+
+Attendees - Matt, Kiersten, Elizabeth
+
+General planning focus again, discussion about calendaring
+Matt reviewed papercall.io - useful tool
+Shared output of meetup tool
+Discussed https://voxxeddays.com/
+
+
+Action items for next meeting - 
+
+Kiersten to review Marketing list of events from 2017
+Matt and Liz to sync next week and review calendar for 2018
+Matt to provide first pass on possible Meetup strategy - search terms, filters
+
+
