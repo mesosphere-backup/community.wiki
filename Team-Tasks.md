@@ -10,3 +10,4 @@ The Community Team is responsible for the following:
  
 * Sending out an email to users@dcos.io about the release with highlights and links to release notes and community resources. See previous emails to the list about releases as a template to draft a similar one.
 * Scheduling a series of tweets from the @dcos account to announce and share the release.
+* Add a note about the release in the [DC/OS Slack](chat.dcos.io) #general channel.
