@@ -29,6 +29,8 @@ Matt to provide first pass on possible Meetup strategy - search terms, filters
 
 **11 December 2017**
 
+Discuss shifting week of meeting to fit into 30 minute later slot and avoid all hands
+
 Review previous action items
 
 CFP review for Jan
