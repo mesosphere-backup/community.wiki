@@ -30,7 +30,11 @@ Matt to provide first pass on possible Meetup strategy - search terms, filters
 **11 December 2017**
 
 Review previous action items
+
 CFP review for Jan
+
 OSCON - SMACK track - customers, internal to Mesosphere, open source users
+
 Added Amr to meeting invite - is anyone else involved in creating CFP's ? 
+
 Matt reviewed PaperCall, Code and Talk and O'Reilly - updated calendar for Jan/Feb
