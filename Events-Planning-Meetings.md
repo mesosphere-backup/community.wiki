@@ -49,11 +49,18 @@ Matt to document discussions about SMACK submissions
 
 OSS Team to reach out to Pires and other Kubernetes folks for talks to submission to Kubecon
 
-DevOps Days Seattle - Liz to submit by Jan 7th
-Spark and AI Summit - Jorg reached out to Florian, Jorg submitted with dev team ? 
-Kubecon - Jan 12th - Matt reached out to Kube team, do we have anything for CNC ? Matt submitted container talk. Specifically call out Mesos in the suggested topics - reach out to Vinod, Ben Mahler for submissions from Hamburg ?
-Velocity San Jose Jan 17th
-OSCON Portland - Jan 30th NEED PLAN
-OSDC Germany - Jan 31st - Matt to submit
-DevOps Days Toronto - Feb 2nd - Liz to submit
+* DevOps Days Seattle - Liz to submit by Jan 7th
+
+* Spark and AI Summit - Jorg reached out to Florian, Jorg submitted with dev team ? 
+
+* Kubecon - Jan 12th - Matt reached out to Kube team, Matt submitted container talk. 
+**Specifically call out Mesos in the suggested topics - reach out to Vinod, Ben Mahler ?
+
+* Velocity San Jose Jan 17th
+
+* OSCON Portland - Jan 30th NEED PLAN
+
+* OSDC Germany - Jan 31st - Matt to submit
+
+* DevOps Days Toronto - Feb 2nd - Liz to submit
 
