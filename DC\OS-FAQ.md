@@ -49,7 +49,7 @@ resolvers:
 
 **How do I authenticate automated processes to run commands against the DCOS API ?**
 
-[Authentication tokens](https://dcos.io/docs/1.10/security/iam-api/) provide a mechanism for authenticating automatically, although they have an expiry period (default 5 days) and may need to be renewed. 
+[Authentication tokens](https://docs.mesosphere.com/1.10/security/oss/iam-api/) provide a mechanism for authenticating automatically, although they have an expiry period (default 5 days) and may need to be renewed. 
 
 **How can I get my OAuth API token to last more than 5 days?**
 
