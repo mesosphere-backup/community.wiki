@@ -60,3 +60,7 @@ See this [blog post](https://medium.com/@richardgirges/authenticating-open-sourc
 **How can I run a process on every agent node ?**
 
 Set the instance count for the task higher than the number of cluster nodes, and specifying [unique](https://mesosphere.github.io/marathon/docs/constraints.html#unique-operator) hostname constraint. This method doesn't allow you to run the task on master nodes, only agents.
+
+**Why do tasks only launch on private agents? The only thing that will run on my public agents in Marathon-LB.**
+
+DC/OS launches your workloads on private agents to protect them from outside tampering, and to uses public nodes only for load balancing traffic from outside the cluster. Unless you have some good reason to launch your tasks on public nodes, they should be on private ones, with outside access controlled by a load balancer. You can learn more about DC/OS node types in the [Node Type documentation](https://docs.mesosphere.com/1.11/overview/architecture/node-types/#public-agent-nodes). 
