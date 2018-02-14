@@ -1,4 +1,4 @@
-The Community Team's mission is to support and grow communities in the DC/OS ecosystem. We aim to achieve this by evangelizing in the wider cloud-native world, empowering external advocates with fantastic content and useful tools, and helping community members to engage with one another by supporting a broad range of communication platforms. 
+The Community Team’s mission is to build and support communities in the DC/OS ecosystem, and grow the  DC/OS and Apache Mesos user base. We aim to achieve this through evangelizing in the wider cloud-native world, empowering external advocates with fantastic content and useful tools, and helping community members to engage with one another by supporting a broad range of communication platforms. 
 
 ## 3 Key Goals
 
