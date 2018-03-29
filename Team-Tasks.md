@@ -16,3 +16,15 @@ The Community Team is responsible for the following:
 * Scheduling a series of tweets from the @dcos account to announce and share the release.
 * Adding a note about the release in the [DC/OS Slack](chat.dcos.io) #general channel.
 * Changing the pinned tweet on the [@dcos](https://twitter.com/dcos) profile page
+
+## Logo refreshes
+
+If the DC/OS logo changes we need to replace it in the following places:
+
+* Slack
+* Twitter
+* GitHub
+* YouTube
+* Meetup
+* Facebook
+* LinkedIn
