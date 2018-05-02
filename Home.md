@@ -14,7 +14,7 @@ Discuss and contribute to DC/OS operations projects including monitoring, loggin
 - [Join the Meeting](https://zoom.us/j/5214852707)
 - [Agenda ](https://docs.google.com/a/mesosphere.io/document/d/1BES5epCEbecCi2EmD5n0Yd0kyb_X2YLBOtu8IYIcYzw/edit?usp=drive_web)
 - [Past meeting recordings](https://www.youtube.com/playlist?list=PLVWqoBEzghqcXot83lXTreTacEeJ5suLi)
-- Slack Channel: [#ops-wg](chat.dcos.io)
+- Slack Channel: [#ops-wg](https://chat.dcos.io/)
 - Leaders:
   - ![Philip Norman](https://avatars2.githubusercontent.com/u/2989362?v=3&s=35) Philip Norman, Mesosphere | [email](mailto:philip@mesosphere.io) | [Twitter](https://twitter.com/philipnrmn) | [GitHub](https://github.com/philipnrmn)
   - ![Miguel Bernadin](https://avatars3.githubusercontent.com/u/8700946?s=35&v=35) Miguel Bernadin, Mesosphere | [email](mailto:mbernadin@mesosphere.io) | [Twitter](https://twitter.com/mingovanburne) | [GitHub](https://github.com/bernadinm)
@@ -25,7 +25,7 @@ Discuss and contribute to DC/OS networking including `dcos-net` and CNI.
 - [Join the Meeting](https://zoom.us/j/776533269)
 - [Agenda](https://docs.google.com/a/mesosphere.io/document/d/1lsKB9sFqbRLVt75F353887AH-BQ8IYd-hhhl1Yt-12o/edit?usp=drive_web)
 - [Past meeting recordings](https://www.youtube.com/playlist?list=PLVWqoBEzghqdGGlDAFuKO-CzpMeOGTins)
-- Slack Channel: [#networking-wg](chat.dcos.io)
+- Slack Channel: [#networking-wg](https://chat.dcos.io/)
 - Leaders:
   - ![Somik Behera](https://avatars2.githubusercontent.com/u/714442?v=3&s=35) Somik Behera, Mesosphere | [email](mailto:somik@mesosphere.io) | [Twitter](https://twitter.com/strikesme) | [GitHub](https://github.com/somikbehera)
   - ![Avinash Sridharan](https://avatars3.githubusercontent.com/u/3128730?v=3&s=35) Avinash Sridharan, Mesosphere | [email](mailto:avinash@mesosphere.io) | [Twitter](https://twitter.com/av1nash_s) | [GitHub](https://github.com/asridharan)
@@ -37,7 +37,7 @@ Discuss and contribute to the DC/OS documentation including docs for certified c
 - [Join the Meeting](https://zoom.us/j/348734627)
 - [Agenda](https://docs.google.com/a/mesosphere.io/document/d/1MzyElUetlFynmPoG51JewA7UH4q9GJBOnOkd34P-nHs/edit?usp=drive_web)
 - [Past meeting recordings](https://www.youtube.com/playlist?list=PLVWqoBEzghqeTDPdugxwj-d3ML5phF3pn)
-- Slack Channel: [#docs-wg](chat.dcos.io)
+- Slack Channel: [#docs-wg](https://chat.dcos.io/)
 - Leader:
   - Pavi Sandhu, Mesosphere | [email](mailto:psandhu@mesosphere.io) | [GitHub](https://github.com/pavisandhu)
 
@@ -53,5 +53,5 @@ An online meetup to discuss topic relevant to the DC/OS ecosystem, and to highli
 - [Join the Meetup Group](https://www.meetup.com/DC-OS-Online-Meetup/) to be notified of upcoming meetings
 - [Join at Meeting time using Zoom](https://zoom.us/j/5214852707)
 - [Past meeting recordings](https://www.youtube.com/playlist?list=PLVWqoBEzghqdpHYXcOESRPLJseA6cRT_q)
-- Slack Channel: [#officehour](chat.dcos.io)
+- Slack Channel: [#officehour](https://chat.dcos.io/)
 - ![Judith Malnick](https://avatars1.githubusercontent.com/u/18082037?s=35&v=35) Judith Malnick, Mesosphere | [email](mailto:jmalnick@mesosphere.io) | [Twitter](https://twitter.com/judithpatudith) | [GitHub](https://github.com/judithpatudith)
