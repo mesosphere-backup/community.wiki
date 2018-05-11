@@ -28,7 +28,6 @@ Discuss and contribute to DC/OS networking including `dcos-net` and CNI.
 - Slack Channel: [#networking-wg](https://chat.dcos.io/)
 - Leaders:
   - ![Somik Behera](https://avatars2.githubusercontent.com/u/714442?v=3&s=35) Somik Behera, Mesosphere | [email](mailto:somik@mesosphere.io) | [Twitter](https://twitter.com/strikesme) | [GitHub](https://github.com/somikbehera)
-  - ![Avinash Sridharan](https://avatars3.githubusercontent.com/u/3128730?v=3&s=35) Avinash Sridharan, Mesosphere | [email](mailto:avinash@mesosphere.io) | [Twitter](https://twitter.com/av1nash_s) | [GitHub](https://github.com/asridharan)
   - ![Jie Yu](https://avatars2.githubusercontent.com/u/1778745?v=3&s=35) Jie Yu, Mesosphere | [email](mailto:jie@mesosphere.io) | [Twitter](https://twitter.com/jie_yu) | [GitHub](https://github.com/jieyu)
 
 ### Documentation
