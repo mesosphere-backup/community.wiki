@@ -64,3 +64,9 @@ Set the instance count for the task higher than the number of cluster nodes, and
 **Why do tasks only launch on private agents? The only thing that will run on my public agents is Marathon-LB.**
 
 DC/OS launches your workloads on private agents to protect them from outside tampering, and to uses public nodes only for load balancing traffic from outside the cluster. Unless you have some good reason to launch your tasks on public nodes, they should be on private ones, with outside access controlled by a load balancer. You can learn more about DC/OS node types in the [Node Type documentation](https://docs.mesosphere.com/1.11/overview/architecture/node-types/#public-agent-nodes). 
+
+# Data Services
+
+**How can I access Kafka brokers from outside my DC/OS cluster?**
+
+See this [GitHub issue](https://github.com/mesosphere/dcos-kafka-service/issues/259).
