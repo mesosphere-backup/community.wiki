@@ -21,7 +21,7 @@ Discuss and contribute to DC/OS operations projects including monitoring, loggin
 
 ### Networking
 Discuss and contribute to DC/OS networking including `dcos-net` and CNI.
-- 3rd Monday of the month at 11:00 AM PT
+- On an ad hoc basis: as needed. 
 - [Join the Meeting](https://zoom.us/j/776533269)
 - [Agenda](https://docs.google.com/a/mesosphere.io/document/d/1lsKB9sFqbRLVt75F353887AH-BQ8IYd-hhhl1Yt-12o/edit?usp=drive_web)
 - [Past meeting recordings](https://www.youtube.com/playlist?list=PLVWqoBEzghqdGGlDAFuKO-CzpMeOGTins)
