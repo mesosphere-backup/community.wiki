@@ -53,4 +53,4 @@ An online meetup to discuss topic relevant to the DC/OS ecosystem, and to highli
 - [Join at Meeting time using Zoom](https://zoom.us/j/5214852707)
 - [Past meeting recordings](https://www.youtube.com/playlist?list=PLVWqoBEzghqdpHYXcOESRPLJseA6cRT_q)
 - Slack Channel: [#officehour](https://chat.dcos.io/)
-- ![Judith Malnick](https://avatars1.githubusercontent.com/u/18082037?s=35&v=35) Judith Malnick, Mesosphere | [email](mailto:jmalnick@mesosphere.io) | [Twitter](https://twitter.com/judithpatudith) | [GitHub](https://github.com/judithpatudith)
+- ![Judith Malnick](https://avatars0.githubusercontent.com/u/4425702?s=400&u=9f9a27e65a5628f70466a14cb9608ec1cd8d0706&v=4) Matt Jarvis, Mesosphere | [email](mailto:mjarvis@mesosphere.io) | [Twitter](https://twitter.com/mattj_io) | [GitHub](https://github.com/mattj-io)
