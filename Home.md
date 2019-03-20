@@ -43,7 +43,7 @@ Discuss and contribute to the DC/OS documentation including docs for certified c
 
 
 ### New Working Groups
-Email [Jörg Schad](mailto:joerg@mesosphere.com) or [Judith Malnick](mailto:jmalnick@mesosphere.io) to propose a new working group.
+Email [Matt Jarvis](mailto:mjarvis@mesosphere.com) or [Nick Jones](mailto:njones@mesosphere.com) to propose a new working group.
 
 ## Community Meetings
 
